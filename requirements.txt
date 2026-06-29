@@ -1,0 +1,9 @@
+# Requirements for Chandra OCR 2
+chandra-ocr[hf]
+torch
+transformers
+accelerate
+pillow
+bitsandbytes
+
+# requirement for tesseract

@@ -1,0 +1,18 @@
+Chandra 2 (best) -- [ handwritten text recognition Support Available ]
+
+dots.ocr-1.5 (Good) -- [ handwritten text recognition Support Available ]
+
+olmOCR-2 ( good, fallback if other 2 in top consume more resources) -- [ handwritten text recognition Support Available ]
+
+docling
+
+paddle OCR
+
+Mistral ocr 4 ( Paid , but good ) -- [ handwritten text recognition Support Available ]
+
+normal tessract ( check first )
+
+DeepSeek OCR
+
+TrOCR
+
