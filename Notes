@@ -1,18 +1,22 @@
-Chandra 2 (best) -- [ handwritten text recognition Support Available ]
+-------My Rating after the research--------
 
-dots.ocr-1.5 (Good) -- [ handwritten text recognition Support Available ]
+ 1. Chandra 2 (Best-- Score ; 85) -- [ handwritten text recognition Support Available ]
 
-olmOCR-2 ( good, fallback if other 2 in top consume more resources) -- [ handwritten text recognition Support Available ]
+ 2.dots.ocr-1.5 (Good -- Score ; 83) -- [ handwritten text recognition Support Available ]
 
-docling
+ 3.olmOCR-2 ( Good -- Score ; 82, fallback if other 2 in top consume more resources) -- [ handwritten text recognition Support Available ]
 
-paddle OCR
+ 4.paddle OCR (Need to check details)
 
-Mistral ocr 4 ( Paid , but good ) -- [ handwritten text recognition Support Available ]
+ 5.TrOCR ( Need to check details)
 
-normal tessract ( check first )
 
-DeepSeek OCR
+ 4.docling  (Need to check details)
+ 6.Mistral ocr 4 ( Paid , but good ) -- [ handwritten text recognition Support Available ]
 
-TrOCR
+ 7.normal tessract -- [ handwritten text recognition Support not Available ]
+
+ 8.DeepSeek OCR ( Need to check details)
+
+ 9.TrOCR ( Need to check details)
 

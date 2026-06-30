@@ -7,3 +7,6 @@ pillow
 bitsandbytes
 
 # requirement for tesseract
+
+
+# requirement for olmOCR-2
